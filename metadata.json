@@ -1,0 +1,6 @@
+{
+  "name": "SevaCare",
+  "description": "Ultra-simple bilingual (Gujarati & English) Hospital Helper for OPD tokens, transparent bills, Ayushman PMJAY checker, live emergency beds, and patient feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

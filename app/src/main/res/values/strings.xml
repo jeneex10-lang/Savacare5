@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">SevaCare</string>
+    <string name="cd_hospital_banner">Hospital helper welcome illustration</string>
+    <string name="cd_language_toggle">Switch app language between English and Gujarati</string>
+    <string name="cd_emergency_call">Dial emergency ambulance helpline</string>
+    <string name="cd_voice_input">Speak your feedback using voice to text</string>
+    <string name="cd_back_button">Navigate back</string>
+</resources>
